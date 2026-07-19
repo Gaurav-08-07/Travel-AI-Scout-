@@ -1,0 +1,6 @@
+{
+  "name": "Travel AI Scout",
+  "description": "An AI-powered travel scouting dashboard that showcases popular destinations, filters stays within budget, and dynamically generates custom 4-day travel itineraries using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
